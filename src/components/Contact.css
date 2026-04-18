@@ -1,0 +1,65 @@
+.contact-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-text {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+}
+
+.contact-text strong {
+  color: var(--text-primary);
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  background-color: var(--card-bg);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  border: 1px solid var(--card-border);
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  justify-content: center;
+}
+
+.contact-item:hover {
+  border-color: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-icon {
+  color: var(--accent-color);
+  font-size: 1.5rem;
+}
+
+.contact-cta {
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .contact-methods {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .contact-item {
+    width: calc(50% - 1rem);
+  }
+}
